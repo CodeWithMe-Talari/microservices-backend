@@ -4,7 +4,7 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 public record OrderCreatedEvent(
-        int orderId,
+        Long orderId,
         Long productId,
         Integer quantity,
         BigDecimal totalPrice,
